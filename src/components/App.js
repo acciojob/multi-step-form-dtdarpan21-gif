@@ -30,10 +30,8 @@ const App = () => {
     };
 
     const prevStep = () => {
-      if (currentStep > 1){
-        setCurrentStep(currentStep)
-      }
-    };
+    setCurrentStep((prevStep) => Math.max(1, prevStep - 1));
+};
 
     const handleSubmit = () => {
       console.log("Form Submitted:, formData");
